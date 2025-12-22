@@ -1,0 +1,6 @@
+[ThinkPad T495 Touchpad Tuning]
+MatchName=*SynPS/2 Synaptics TouchPad*
+ModelUdevType=touchpad
+ModelTouchPadJitterFilter=0
+AttPressureRange=10:8
+AttrPalmSizeThreshold=12
