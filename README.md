@@ -9,16 +9,17 @@ A detailed description about how to fix these issues is available below.
 
 ## Touchpad
 
-T495's touchpad supports SMBus for high refresh rates and precision. Unfortunately, the protocol is perfectly supported on Windows but not on Linux. So, to make the touchpad working, Linux fallbacks to PS/2 mode. However, sensivity doesn't work very well without some tuning to **libinput** configuration.
+T495's touchpad supports RMI for high refresh rates and precision. Unfortunately, the protocol is perfectly supported on Windows but not on Linux. So, in order to make the touchpad working, Linux fallbacks to PS/2 mode. However, sensivity doesn't work very well without some tuning to **libinput** configuration.
 
 Download the `local-overrides.quirks` file and put it into the `/etc/libinput` directory (create it if it's not available).
 
 ## Audio
 
-Standard equalization is very bad on Linux, it looks like you're making a phone call. Luckily, thanks to JackHack96's EasyEffects presets, I've found ad optimal configuration for this notebook. All you have to do is:
+Standard equalization is very bad on Linux, it looks like you're making a phone call. Luckily, thanks to shuhaowu's EasyEffects presets, I've found ad optimal configuration for this notebook. All you have to do is:
 
-1. Download EasyEffects for your distro
-2. Import the preset and make sure EasyEffects starts at boot.
+1. Download EasyEffects for your distro;
+2. Make sure EasyEffects starts at boot;
+3. Import the IRS into the Convolver effect.
 
 ## Almost done
 
@@ -26,4 +27,4 @@ If I'll find other issues with this laptop on Linux, I will be glad to share any
 
 ## Credits
 
-JackHack97's EasyEffects presets: https://github.com/JackHack96/EasyEffects-Presets
+shuhaowu's EasyEffects presets: https://github.com/shuhaowu/linux-thinkpad-speaker-improvements
